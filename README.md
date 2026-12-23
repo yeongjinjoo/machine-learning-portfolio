@@ -38,6 +38,10 @@ R 4.5.2로 실행했습니다. 모든 코드는 수업 개인 실습에서 작�
 
 저장소 루트에서 `Rscript recommend.R`을 실행하면 별도 CSV 없이 추천 예제를 확인할 수 있습니다. 나머지는 같은 형식과 행 순서의 원본 파일이 필요합니다. 위 수치는 지정된 실습 데이터와 분할에 한정됩니다.
 
+## 보조 예제 · 문서 분석과 대화
+
+[애니원 톡](examples/kiosk)은 메뉴판 구조화 결과를 후속 질문에 전달하는 Python 예제입니다. 위 네 가지 R 분석과 별개의 AI 활용 실습으로 구분했습니다. 저장소 루트에서 `python examples/kiosk/demo.py`, `python examples/kiosk/assistant.py`로 가상 입력을 확인할 수 있습니다. 실사진 인식 성능을 평가한 결과는 아닙니다.
+
 ---
 
 [전체 포트폴리오](https://github.com/yeongjinjoo)

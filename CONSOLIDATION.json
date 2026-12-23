@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-23",
+  "sources": [
+    {
+      "source": "upstage-kiosk",
+      "original_commit": "abb671367b5b18b1fc869d9180f02409e836789e",
+      "path": "examples/kiosk"
+    }
+  ],
+  "private_sources_published": false
+}
